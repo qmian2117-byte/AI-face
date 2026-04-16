@@ -373,3 +373,4 @@ python -u -X utf8 test/pd_only_comparison.py
 | `Head tilt rejected` | Instruct user to hold head straight |
 | `Image too dark` | Improve lighting conditions |
 # finalproject
+# AI-face
